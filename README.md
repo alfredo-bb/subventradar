@@ -87,6 +87,17 @@ Three tools for Claude Desktop:
 | Data | Apispain.es (BOE, BDNS, BORME) and other official sources |
 | Integration | Model Context Protocol (MCP) |
 
+## Screenshots
+
+**The problem it solves**
+![The problem](subvent2.jpg)
+
+**How relevance is decided**
+![AI engine](subvent1.jpg)
+
+**Pricing**
+![Pricing](subvent3.jpg)
+
 ## Results
 
 <!-- TODO: fill with real numbers, or delete this section -->
@@ -96,4 +107,4 @@ Three tools for Claude Desktop:
 
 ## Contact
 
-Alfredo Bescos · [LinkedIn](https://www.linkedin.com/in/TODO) · [GitHub](https://github.com/alfredo-bb)
+Alfredo Bescos · [LinkedIn](https://www.linkedin.com/in/alfredobb) · [GitHub](https://github.com/alfredo-bb)
