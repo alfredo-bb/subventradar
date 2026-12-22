@@ -7,7 +7,7 @@
 > This is a commercial product, so the source code is private. This repository documents what it does and how it is built. I'm happy to walk through the code in an interview.
 
 <!-- TODO: screenshot or GIF of the daily email and a query in Claude Desktop -->
-![Daily email](docs/email.png)
+![Daily email]
 
 ## The problem
 
@@ -97,13 +97,6 @@ Three tools for Claude Desktop:
 
 **Pricing**
 ![Pricing](subvent3.jpg)
-
-## Results
-
-<!-- TODO: fill with real numbers, or delete this section -->
-- Grants processed per day: …
-- Client companies tracked: …
-- Classifier precision and recall on a hand-labelled set: …
 
 ## Contact
 
