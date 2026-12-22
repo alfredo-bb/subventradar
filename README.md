@@ -7,7 +7,6 @@
 > This is a commercial product, so the source code is private. This repository documents what it does and how it is built. I'm happy to walk through the code in an interview.
 
 <!-- TODO: screenshot or GIF of the daily email and a query in Claude Desktop -->
-![Daily email]
 
 ## The problem
 
